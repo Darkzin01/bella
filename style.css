@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #121212;
+  color: white;
+}
+
+/* esconder */
+.hidden {
+  display: none;
+}
+
+/* INTRO */
+.intro {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1db954, #121212);
+}
+
+.intro button {
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* FUNDO */
+.bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url("img1.jpg") center/cover;
+  filter: blur(40px) brightness(0.3);
+  z-index: -1;
+}
+
+/* HEADER */
+header {
+  padding: 20px;
+}
+
+/* SPOTIFY */
+.spotify {
+  padding: 20px;
+}
+
+/* ÁLBUNS */
+.albums {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.album {
+  background: #181818;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.album img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* PLAYER */
+.player {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #181818;
+  padding: 15px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.player img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+/* ANIMAÇÃO */
+.spin {
+  animation: girar 6s linear infinite;
+}
+
+@keyframes girar {
+  from { transform: rotate(0); }
+  to { transform: rotate(360deg); }
+}
+
+/* CORAÇÕES */
+.hearts::before {
+  content: "💖 💕 💗 💓 💞";
+  position: fixed;
+  width: 100%;
+  animation: subir 10s linear infinite;
+}
+
+@keyframes subir {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-10vh); }
+}

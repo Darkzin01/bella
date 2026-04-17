@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Isabella 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TELA INICIAL -->
+<div id="intro" class="intro">
+  <h1>💖 Para Isabella</h1>
+  <button onclick="enterSite()">Clique para entrar</button>
+</div>
+
+<!-- SITE -->
+<div id="main" class="hidden">
+
+  <div class="bg" id="bg"></div>
+
+  <header>
+    <h1>🎶 Isabella</h1>
+    <p>Juntos há <span id="days"></span> dias 💖</p>
+  </header>
+
+  <!-- PLAYLIST -->
+  <div class="spotify">
+    <iframe src="https://open.spotify.com/embed/playlist/6BarP0JvaP5Tq0GtgCFXtZ"
+  width="100%" height="352" frameborder="0"
+  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+  </div>
+
+  <div class="hearts"></div>
+
+  <!-- ÁLBUNS -->
+  <div class="albums">
+    <div class="album" onclick="selectAlbum(0)">
+      <img src="img1.jpg">
+      <h3>Meu Amor</h3>
+    </div>
+
+    <div class="album" onclick="selectAlbum(1)">
+      <img src="img2.jpg">
+      <h3>ISABELLA</h3>
+    </div>
+
+    <div class="album" onclick="selectAlbum(2)">
+      <img src="img3.jpg">
+      <h3>Amor Verdadeiro</h3>
+    </div>
+
+    <div class="album" onclick="selectAlbum(3)">
+      <img src="img4.jpg">
+      <h3>Para Sempre Nós</h3>
+    </div>
+  </div>
+
+  <!-- PLAYER -->
+  <div class="player">
+    <img id="cover" src="img1.jpg" class="spin">
+    <div>
+      <h2 id="title">Nosso Começo</h2>
+      <p>Isabella</p>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
